@@ -9,6 +9,7 @@ git clone https://github.com/fernandomitre7/file-delete-mcp
 cd file-delete-mcp
 make build
 # produces ./file-delete-mcp (requires Go 1.25+)
+make test    # unit + MCP integration tests
 ```
 
 ## Usage
