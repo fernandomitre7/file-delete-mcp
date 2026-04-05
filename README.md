@@ -19,9 +19,9 @@ Register in `~/Library/Application Support/Claude/claude_desktop_config.json`:
 {
   "mcpServers": {
     "file-delete": {
-      "command": "/Users/mitre/code/file-delete-mcp/file-delete-mcp",
+      "command": "/path/to/file-delete-mcp",
       "args": [
-        "/Users/mitre/code",
+        "/Users/{user}/code",
         "/path/to/other/allowed/dir"
       ]
     }
